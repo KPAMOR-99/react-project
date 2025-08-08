@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #fdfdfd;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+/* Top profile section */
+#top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+}
+
+div img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ccc;
+}
+
+#profile-details ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 20px;
+}
+
+#profile-details li {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.btn {
+    width: 100px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #388e3c;
+}
+
+#view-expenses {
+    margin-left: auto;
+    padding: 20px;
+}
+
+/* Cards Section */
+#bottom {
+    margin: 30px;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+}
+
+.summary-card {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.summary-card h3 {
+    font-size: 1.2rem;
+    color: #444;
+}
+
+.summary-card span {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Expenses Section */
+.list-page {
+    padding: 30px;
+}
+
+/* Expense Table */
+#expenses-list {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#expenses-list th,
+#expenses-list td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+#expenses-list th {
+    background-color: #f4f4a8;
+    color: #222;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+#expenses-list tr:hover {
+    background-color: #f9f9f9;
+}
+
+#expenses-list tr:last-child td {
+    border-bottom: none;
+}
+
+#total-container {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Selected Rows */
+.single-expense {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.select-checkbox {
+    display: none;
+}
+
+.selected {
+    background-color: rgba(70, 130, 180, 0.1);
+    border-left: 4px solid steelblue;
+}
+
+#deleteSelectedBtn {
+    background-color: crimson;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+    font-weight: bold;
+    display: none;
+    transition: background-color 0.3s;
+}
+
+#deleteSelectedBtn:hover {
+    background-color: darkred;
+}
+#submitbtn{
+    width: 30px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Form Section */
+#form-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 30px;
+}
+
+#form-title {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+#add-form label {
+    font-weight: 500;
+    display: block;
+    margin-top: 10px;
+}
+
+#add-form input[type="text"],
+#add-form input[type="number"],
+#add-form input[type="date"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#add-form p,
+#add-form label[for="credit"],
+#add-form label[for="debit"] {
+    display: inline-block;
+    margin-right: 10px;
+    font-weight: normal;
+}
+
+#add-form input[type="radio"] {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+
+#add-form input[type="submit"] {
+    margin-top: 20px;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#add-form input[type="submit"]:hover {
+    background-color: #388e3c;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    #top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .summary-card {
+        width: 100%;
+    }
+}
